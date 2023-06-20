@@ -1,5 +1,7 @@
 <details>
 <summary>FPSController</summary>
 <br>
-This is how you dropdown.
+Comp1
+Comp2
+Comp3
 </details>
