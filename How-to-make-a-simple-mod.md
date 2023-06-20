@@ -1,9 +1,17 @@
 # Instructions
 
 1. Install Visual Studio if you haven't already from [here](https://visualstudio.microsoft.com/downloads/)
+
+![](https://cdn.discordapp.com/attachments/962420663438692365/1120749948879777792/image.png)
+
 2. Create a "Class Library (.NET Framework)" and select .NET Framework 3.5
+
+![](https://cdn.discordapp.com/attachments/962420663438692365/1120750143218667550/image.png)
+
 3. Rename your class to whatever you want (Has to be unique)
 4. Right click on References and add the UnityEngine.dll that's located in "./NoTime_64(32)/Managed/UnityEngine.dll"
+
+![](https://cdn.discordapp.com/attachments/962420663438692365/1120750513353412608/image.png)
 
 ### Simple fps unlocker mod
 
