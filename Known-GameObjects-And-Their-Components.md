@@ -1,9 +1,47719 @@
 <details>
 <summary>Main Menu</summary>
 
+ <details>
+<summary>DeveloperToolkit</summary>
+ <br>
+Transform
+ <br>
+DeveloperToolkit
+ </details>
+ <details>
+<summary>SteamAPI</summary>
+ <br>
+Transform
+ <br>
+ru
+ </details>
+ <details>
+<summary>LoadMods</summary>
+ <br>
+Transform
+ <br>
+rs
+ </details>
+ <details>
+<summary>lamps_1940 (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ <br>
+Rigidbody
+ <br>
+jz
+ </details>
+ <details>
+<summary>Mesh_Exterior</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+BoxCollider
+ <br>
+BoxCollider
+ <br>
+BoxCollider
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>pressed (12)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>jet</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+Light
+ </details>
+ <details>
+<summary>lamps_1940 (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ <br>
+Rigidbody
+ <br>
+jz
+ </details>
+ <details>
+<summary>Broadleaf_Desktop_LOD2 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>_PSXControl</summary>
+ <br>
+Transform
+ <br>
+vg
+ </details>
+ <details>
+<summary>pouff</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>lamp (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Torus (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>engineenable</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Cylinder_001 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Mesh</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Image</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Cube (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>display</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Main</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>music</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ <br>
+tn
+ </details>
+ <details>
+<summary>heatalarm</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>campos_1</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Plane (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>display (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wall (11)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Workshop</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ <br>
+Button
+ <br>
+EventTrigger
+ </details>
+ <details>
+<summary>Date</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>Cube (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Plans (3)</summary>
+ <br>
+RectTransform
+ <br>
+Canvas
+ </details>
+ <details>
+<summary>button</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cube (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>halo</summary>
+ <br>
+Transform
+ <br>
+Halo
+ </details>
+ <details>
+<summary>Plane (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>lamp (13)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>title (6)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>lamps_1940 (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ <br>
+Rigidbody
+ <br>
+jz
+ </details>
+ <details>
+<summary>exit</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ <br>
+Button
+ <br>
+EventTrigger
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>table (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>intrior</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>CubeLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>timedisplay</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+Rigidbody
+ <br>
+ox
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>table (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Animator
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>landingLight</summary>
+ <br>
+Transform
+ <br>
+na
+ </details>
+ <details>
+<summary>shield (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>smoke (1)</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>button</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>headlight_1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>ImpostersHandler</summary>
+ <br>
+Transform
+ <br>
+ImpostersHandler
+ </details>
+ <details>
+<summary>content</summary>
+ <br>
+RectTransform
+ <br>
+ContentSizeFitter
+ </details>
+ <details>
+<summary>Cube (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>healthpercent</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>version</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>Viewport</summary>
+ <br>
+RectTransform
+ <br>
+Mask
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>lamp (16)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Canvas</summary>
+ <br>
+RectTransform
+ <br>
+Canvas
+ <br>
+CanvasScaler
+ <br>
+GraphicRaycaster
+ </details>
+ <details>
+<summary>Fusion_Core</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>landingLight</summary>
+ <br>
+Transform
+ <br>
+na
+ </details>
+ <details>
+<summary>exit</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Torus (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>stud (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Text (1)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ <br>
+op
+ <br>
+tn
+ </details>
+ <details>
+<summary>Mesh</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>EventSystem</summary>
+ <br>
+Transform
+ <br>
+EventSystem
+ <br>
+StandaloneInputModule
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>rubbish</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Animator
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Quests</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>timecircuit</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+Rigidbody
+ <br>
+ox
+ <br>
+BoxCollider
+ <br>
+BoxCollider
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>spot</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>knob (2)</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ <br>
+Rigidbody
+ <br>
+ox
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Wheel_back_right</summary>
+ <br>
+Transform
+ <br>
+WheelCollider
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>display</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+qw
+ </details>
+ <details>
+<summary>Text</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ <br>
+op
+ <br>
+tn
+ </details>
+ <details>
+<summary>Torus (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>topob</summary>
+ <br>
+Transform
+ <br>
+Camera
+ </details>
+ <details>
+<summary>lamp (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Plane (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>headlight</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ </details>
+ <details>
+<summary>Mesh</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Streets (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Wheel_front_left</summary>
+ <br>
+Transform
+ <br>
+WheelCollider
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>QuestAgent</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+lh
+ <br>
+NavMeshAgent
+ </details>
+ <details>
+<summary>Plane (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>campos_2</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>button_1 (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>pressed</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Text</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ <br>
+op
+ <br>
+tn
+ </details>
+ <details>
+<summary>Cylinder</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Image (1)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>mesh</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Torus (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Spotlight (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+zq
+ <br>
+zq
+ </details>
+ <details>
+<summary>mesh</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>TextureLoader</summary>
+ <br>
+Transform
+ <br>
+to
+ </details>
+ <details>
+<summary>Canvas</summary>
+ <br>
+RectTransform
+ <br>
+Canvas
+ <br>
+CanvasScaler
+ <br>
+GraphicRaycaster
+ </details>
+ <details>
+<summary>effect_pos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>scandistance</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>monitor2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Lod_1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>savedisplay</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>landingLight</summary>
+ <br>
+Transform
+ <br>
+na
+ </details>
+ <details>
+<summary>Plans (2)</summary>
+ <br>
+RectTransform
+ <br>
+Canvas
+ </details>
+ <details>
+<summary>Camera</summary>
+ <br>
+Transform
+ <br>
+nw
+ <br>
+AudioSource
+ <br>
+Console
+ <br>
+qt
+ <br>
+AudioSource
+ <br>
+vk
+ <br>
+nb
+ </details>
+ <details>
+<summary>Mesh</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Mesh</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>menuUI</summary>
+ <br>
+Transform
+ <br>
+Camera
+ </details>
+ <details>
+<summary>Canvas (1)</summary>
+ <br>
+RectTransform
+ <br>
+Canvas
+ <br>
+CanvasScaler
+ <br>
+GraphicRaycaster
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>wire</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Quad (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Cylinder (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+CapsuleCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>light</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Text</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ <br>
+op
+ <br>
+tn
+ </details>
+ <details>
+<summary>carload</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>numpad</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>pressed (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>landingLight</summary>
+ <br>
+Transform
+ <br>
+na
+ </details>
+ <details>
+<summary>options</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ <br>
+Button
+ <br>
+EventTrigger
+ </details>
+ <details>
+<summary>lamp (14)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>button_1 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+Rigidbody
+ <br>
+ox
+ <br>
+AudioSource
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>door2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+Rigidbody
+ <br>
+jp
+ <br>
+ox
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Cube (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>wall (12)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Facility</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Scrollbar Vertical</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ <br>
+Scrollbar
+ </details>
+ <details>
+<summary>pressed (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Streets (16)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>_menustuff</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>lamp (20)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>stud (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Image (1)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>mesh</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>donutshop</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>door2 (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Torus (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>jet</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+Light
+ </details>
+ <details>
+<summary>Streets (30)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>door1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+Rigidbody
+ <br>
+jp
+ <br>
+ox
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Torus (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CubeLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Plane (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>shell</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>carcampos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Speed (2)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Cube (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>Plane (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Plane (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>pressed (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Speed</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>halo (1)</summary>
+ <br>
+Transform
+ <br>
+Halo
+ </details>
+ <details>
+<summary>Cube (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>Questcanvas</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Events</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CarEditor</summary>
+ <br>
+Transform
+ <br>
+jq
+ </details>
+ <details>
+<summary>landingLight</summary>
+ <br>
+Transform
+ <br>
+na
+ </details>
+ <details>
+<summary>knob (1)</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+ox
+ <br>
+AudioSource
+ <br>
+BoxCollider
+ <br>
+Light
+ </details>
+ <details>
+<summary>lamps_1940 (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ <br>
+Rigidbody
+ <br>
+jz
+ </details>
+ <details>
+<summary>pouff (2)</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>shell (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>weel</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>heat</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>table (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Image (1)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>wall (10)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>camPos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>lift</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>body</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Plans (1)</summary>
+ <br>
+RectTransform
+ <br>
+Canvas
+ </details>
+ <details>
+<summary>pouff (1)</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Image</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>door (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+Rigidbody
+ <br>
+ox
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>monitor2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>door2 (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>interior</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>pressed (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>WaterReflectionReflection Probes Camera</summary>
+ <br>
+Transform
+ <br>
+Camera
+ </details>
+ <details>
+<summary>credits</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ <br>
+Button
+ <br>
+EventTrigger
+ </details>
+ <details>
+<summary>cardrive</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>load</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ <br>
+Button
+ <br>
+EventTrigger
+ </details>
+ <details>
+<summary>Torus (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>lamps_1940 (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ <br>
+Rigidbody
+ <br>
+jz
+ </details>
+ <details>
+<summary>Text (1)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ <br>
+op
+ <br>
+tn
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>lamps_1940 (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ <br>
+Rigidbody
+ <br>
+jz
+ </details>
+ <details>
+<summary>title (5)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>enginesound</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Broadleaf_Desktop_LOD2 (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>liftfake (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Light
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Text (1)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ <br>
+op
+ <br>
+tn
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>smoke</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>lamp (12)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>MainMenu</summary>
+ <br>
+RectTransform
+ <br>
+Canvas
+ <br>
+CanvasScaler
+ <br>
+GraphicRaycaster
+ <br>
+AudioSource
+ <br>
+vh
+ <br>
+qw
+ </details>
+ <details>
+<summary>jet</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+Light
+ </details>
+ <details>
+<summary>EnvironmentSetup</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CubeLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>2000</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Date</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ <br>
+tn
+ </details>
+ <details>
+<summary>Cube (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Torus (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Cube (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>pressed (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Cylinder (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+CapsuleCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>stud</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CubeLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>carhealth</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>button_1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+Rigidbody
+ <br>
+ox
+ <br>
+AudioSource
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Directional light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+AudioSource
+ <br>
+WindZone
+ </details>
+ <details>
+<summary>Image</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>obstacle</summary>
+ <br>
+Transform
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Plane (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>CubeLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>glass</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>lamps_1940 (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ <br>
+Rigidbody
+ <br>
+jz
+ </details>
+ <details>
+<summary>oldrevolver</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>Description</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ <br>
+tn
+ </details>
+ <details>
+<summary>monitor2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>button_1 (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cube (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>Cylinder (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+CapsuleCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>spot (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Wheel</summary>
+ <br>
+Transform
+ <br>
+ox
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Carmesh_menureplica</summary>
+ <br>
+Transform
+ <br>
+uh
+ <br>
+AudioSource
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>lamp (15)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Image</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>monitor2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>timedisplay (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>monitor2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+qw
+ </details>
+ <details>
+<summary>landingLight</summary>
+ <br>
+Transform
+ <br>
+na
+ </details>
+ <details>
+<summary>Torus (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>extinguisher_001</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Lod_1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Image</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>xoeM_I_M</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Quad (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>knob (3)</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ <br>
+Rigidbody
+ <br>
+ox
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>carcamposOptions</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>hovercolumn</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>landingLight</summary>
+ <br>
+Transform
+ <br>
+na
+ </details>
+ <details>
+<summary>Quad</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Scroll View</summary>
+ <br>
+RectTransform
+ <br>
+ScrollRect
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>ManhoferMainLabs</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>shield</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>Torus (10)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Image</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ <br>
+Animator
+ </details>
+ <details>
+<summary>reactor</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>carPOs</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>lamp (17)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>enginedisable</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>mall</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>liftfake</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Light
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>door1 (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Torus (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>weel</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>pressed</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>new</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ <br>
+Button
+ <br>
+EventTrigger
+ </details>
+ <details>
+<summary>monitorGlass</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>charge</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>pressed (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>render</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+qw
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>jet</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+Light
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Reactorhatch</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+jp
+ <br>
+AudioSource
+ <br>
+ox
+ </details>
+ <details>
+<summary>CubeLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>WannaBeTardis</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Broadleaf_Desktop_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>reactor</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+Rigidbody
+ <br>
+Reactor
+ <br>
+Light
+ </details>
+ <details>
+<summary>Camera</summary>
+ <br>
+Transform
+ <br>
+Camera
+ <br>
+AudioListener
+ <br>
+zf
+ <br>
+car
+ <br>
+car
+ <br>
+cbc
+ <br>
+bzw
+ <br>
+HighlightingRenderer
+ </details>
+ <details>
+<summary>savedisplay</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>smoke_brakes</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>lamp (18)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>weel</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Speed (3)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>Wheel_front_right</summary>
+ <br>
+Transform
+ <br>
+WheelCollider
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>lamps_1940 (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ <br>
+Rigidbody
+ <br>
+jz
+ </details>
+ <details>
+<summary>street</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>door1 (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>eyes (14)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CubeLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>headlight</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>book</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Animator
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>weel</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>CubeLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Wheel_back_left</summary>
+ <br>
+Transform
+ <br>
+WheelCollider
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>display</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>landingLight</summary>
+ <br>
+Transform
+ <br>
+na
+ </details>
+ <details>
+<summary>Streets (24)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>table (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Animator
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>CubeLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CubeLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>button</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Cylinder_001</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Plane (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>act2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>dis_pos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>OhNo</summary>
+ <br>
+Transform
+ <br>
+no
+ <br>
+oc
+ </details>
+ <details>
+<summary>car</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>lights</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+ox
+ <br>
+AudioSource
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Spotlight</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+zq
+ <br>
+zq
+ </details>
+ <details>
+<summary>Quad (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ne
+ </details>
+ <details>
+<summary>stud</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>future_enhance</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>reactor</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Lod_1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Quad (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>WaterReflectionCamera</summary>
+ <br>
+Transform
+ <br>
+Camera
+ </details>
+ <details>
+<summary>Speed</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
 </details>
 
 <details>
 <summary>Game</summary>
 
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>ParentTrigger</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+pi
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+jx
+ </details>
+ <details>
+<summary>Parenter</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Secondary</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+Rigidbody
+ <br>
+ChipSlot
+ <br>
+AudioSource
+ <br>
+pa
+ <br>
+bbp
+ <br>
+ox
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>PrimaryB</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+Rigidbody
+ <br>
+ChipSlot
+ <br>
+AudioSource
+ <br>
+pa
+ <br>
+bbp
+ <br>
+ox
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>PrimaryA</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+Rigidbody
+ <br>
+ChipSlot
+ <br>
+AudioSource
+ <br>
+pa
+ <br>
+bbp
+ <br>
+ox
+ </details>
+ <details>
+<summary>TrunkSpawn</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>noncamera</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>exit2</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>noncamera</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>exit1</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>noncamera</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>sit2</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>noncamera</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>sit1</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>hover</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+Rigidbody
+ <br>
+ox
+ <br>
+BoxCollider
+ <br>
+AudioSource
+ <br>
+tp
+ </details>
+ <details>
+<summary>ChipSlot</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+Rigidbody
+ <br>
+ChipSlot
+ <br>
+AudioSource
+ <br>
+pa
+ </details>
+ <details>
+<summary>Particle System (1)</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+AudioSource
+ <br>
+Light
+ <br>
+TrailRenderer
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+AudioSource
+ <br>
+Light
+ <br>
+TrailRenderer
+ </details>
+ <details>
+<summary>enginesound</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>inactive</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+AudioSource
+ <br>
+sz
+ </details>
+ <details>
+<summary>antipressed</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+AudioSource
+ <br>
+sz
+ </details>
+ <details>
+<summary>antigrav</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+Rigidbody
+ <br>
+ox
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>engineenable</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>pressed</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>enginedisable</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>coolingButton</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+Rigidbody
+ <br>
+ox
+ <br>
+AudioSource
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>pressed</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>enginesound</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>reactorButton</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+Rigidbody
+ <br>
+ox
+ <br>
+AudioSource
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>timecircuit</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+Rigidbody
+ <br>
+ox
+ <br>
+BoxCollider
+ <br>
+BoxCollider
+ <br>
+AudioSource
+ <br>
+sz
+ <br>
+tp
+ <br>
+tp
+ </details>
+ <details>
+<summary>lights button_lit</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>lights</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+ox
+ <br>
+AudioSource
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>WheelMeshEnter</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+ox
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>WheelParent</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>dis_pos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CamPos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>SaveSystem</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ <br>
+Rigidbody
+ <br>
+ox
+ <br>
+AudioSource
+ <br>
+qt
+ </details>
+ <details>
+<summary>cassette</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>button</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>InnerLight</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+ox
+ <br>
+AudioSource
+ <br>
+BoxCollider
+ <br>
+tp
+ <br>
+tp
+ </details>
+ <details>
+<summary>idle</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>hovertext</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>hoverwarning</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Image</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>carhealth</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>healthpercent</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>reactor</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>charge</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>Charge</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ <br>
+tn
+ </details>
+ <details>
+<summary>heat2</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ <br>
+tn
+ </details>
+ <details>
+<summary>heat</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>Speed</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>CarCanvas</summary>
+ <br>
+RectTransform
+ <br>
+Canvas
+ </details>
+ <details>
+<summary>timemachine</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+ud
+ </details>
+ <details>
+<summary>SENSCHARGE</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+Rigidbody
+ <br>
+ui
+ </details>
+ <details>
+<summary>SENSREACT</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+Rigidbody
+ <br>
+Reactor
+ <br>
+Light
+ </details>
+ <details>
+<summary>enterTimeTrigger</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+ox
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>numpad</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>CarSetup</summary>
+ <br>
+Transform
+ <br>
+jr
+ </details>
+ <details>
+<summary>Carmesh(Clone)</summary>
+ <br>
+Transform
+ <br>
+kf
+ <br>
+sp
+ <br>
+pa
+ <br>
+pa
+ <br>
+pa
+ <br>
+pa
+ </details>
+ <details>
+<summary>audi(Clone)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>audi(Clone)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>audi(Clone)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>audi(Clone)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>audi(Clone)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>audi(Clone)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>audi(Clone)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>audi(Clone)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>audi(Clone)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>audi(Clone)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>DeveloperToolkit</summary>
+ <br>
+Transform
+ <br>
+DeveloperToolkit
+ </details>
+ <details>
+<summary>SteamAPI</summary>
+ <br>
+Transform
+ <br>
+ru
+ </details>
+ <details>
+<summary>LoadMods</summary>
+ <br>
+Transform
+ <br>
+rs
+ </details>
+ <details>
+<summary>wp (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>machbg</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>fragment (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>1550</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>AgentPos (21)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>shopMisc</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>coral (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp gobbo (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>waypoint (2)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (37)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>shack</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock 1 (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>sealpos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp (27)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (54)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>eyes</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>ice (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>BookStand</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+iw
+ </details>
+ <details>
+<summary>pillar (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Pillar (5)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Point light (2)</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Plane (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>pinelakeStarFade</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>WaterMist</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>HotSpring B (1)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (23)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3 (53)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Plane (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>chair (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>urne</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>_Marker_Mountain</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>group (7)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>islaexit cookie</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>flowers</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>AgentPos (14)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>bridge navmesh (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp swampMonster (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>clock</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>wp (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (13)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>instanceRocks (4)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>lookout</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Audio</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>climb4</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>platform 1 (13)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock (13)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3 (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp Big (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Cel_ApeGalaxy</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ox
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ss
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>saeule (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Rock3 (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Barred_door (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Door
+ <br>
+ox
+ <br>
+NavMeshObstacle
+ <br>
+BoxCollider
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>group (3)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>tele</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+iv
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>instanceEagle (4)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>ded (2)</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>cone</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+AudioSource
+ <br>
+AudioReverbZone
+ </details>
+ <details>
+<summary>Cel_Mars</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+no
+ <br>
+LensFlare
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>ded (1)</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ <br>
+gi
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp (18)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (10)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Plane (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (46)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>pos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>spiderwave2 (5)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>camPos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (39)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>fire</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ <br>
+Rigidbody
+ <br>
+Halo
+ <br>
+AudioSource
+ <br>
+mh
+ </details>
+ <details>
+<summary>wp_native (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock4 (12)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>alienSun1</summary>
+ <br>
+Transform
+ <br>
+LensFlare
+ </details>
+ <details>
+<summary>FortDunGuard</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+pa
+ <br>
+os
+ <br>
+NavMeshAgent
+ <br>
+CitizenAI
+ <br>
+lh
+ <br>
+ws
+ </details>
+ <details>
+<summary>wp (39)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock_big (22)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Sit pray (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ <br>
+tp
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>DelgadoSittingSkelleton</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>Rock3 (37)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>woodChopCount</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+if
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Timeshards</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>yellowstonePond || walkSound9</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>light</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>torch (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Terrain_Object</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>wp swampMonster (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Plane (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Cube (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>candle 1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>edwiesewie1</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Marker_CraterImpact</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Plane (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (51)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>rocks</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>escapepos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>sealpos2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>ice</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Elanor (9)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>escapepos (2)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>pos (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>crystal (4)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>NativeBarTender</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+st
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+os
+ <br>
+NavMeshAgent
+ <br>
+CitizenAI
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (42)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>willowTree (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+vp
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock_long (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock4 (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Mountain</summary>
+ <br>
+Transform
+ <br>
+sc
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (59)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>IceAge</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>pos (3)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>camPos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>baked</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Rock_big only stone (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (41)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Music</summary>
+ <br>
+Transform
+ <br>
+oh
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (12)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>ancient table</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>urnebig (6)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>WildWestRock B (12)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (19)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>1800</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ </details>
+ <details>
+<summary>randomItemCoconuts (1)</summary>
+ <br>
+Transform
+ <br>
+qa
+ </details>
+ <details>
+<summary>podExit</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>cave_Interior (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>CampfireSmol</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>AgentPos (16)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Rock (29)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>horsepos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (10)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (42)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (42)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>OrbitOffset</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Campfire</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Rock (80)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (50)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>wp (35)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (17)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (47)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>sandycave</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>WorldRef</summary>
+ <br>
+Transform
+ <br>
+ty
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>group (13)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>eggs (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>stonetiki (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>nutria</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock_big (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Point light (2)</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>fragment</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp wolf</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>wp (53)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>sun</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+LensFlare
+ </details>
+ <details>
+<summary>Weather_0</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>wolfsPelt</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock (23)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Image (2)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>mesh0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>chopPile (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>healthSting</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>ShermanEscape (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>button</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>carPosArea1</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock_big (16)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Nature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>instanceRocks</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Spiky (2)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>cam_center</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>ANCIENT SUPERCAVE</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>pos (10)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>WildWestRock B (5)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Festivities</summary>
+ <br>
+Transform
+ <br>
+sf
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp_native (15)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>oldForest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>mesh0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (29)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3 (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>eggs (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>crimsonGang</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>fishes</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock (55)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Crosshair_idle</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Waterfall</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>instance Reserve (3)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Rock (76)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (2)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Image (1)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>fragment (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>coral2 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>NearRender</summary>
+ <br>
+Transform
+ <br>
+Camera
+ <br>
+zf
+ <br>
+xs
+ <br>
+gv
+ <br>
+xr
+ <br>
+xq
+ <br>
+Light
+ <br>
+bzw
+ </details>
+ <details>
+<summary>flood</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (40)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>carRespawn (14)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>carAccelerator (1)</summary>
+ <br>
+Transform
+ <br>
+ic
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>wp Big (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>mesh</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ <br>
+ud
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>bridgepos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>ocean_water_NavMesh</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+ccl
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Rock3 (17)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>coral2 (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp_native (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>trigger (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>spidertarget</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>outpos1 (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp Big (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>cavestables</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>bridge navmesh (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>WaterLevel</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+tu
+ </details>
+ <details>
+<summary>WildWestRock B (4)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>environmentalItems</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>teleport</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>hint</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>instance Reserve (8)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>water</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (27)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>pillar (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>bookshelfAncientFilled (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>turtles2</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>interact</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+mo
+ <br>
+ox
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Rock3 (26)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>instanceRaven (9)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>instanceRaven (6)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>Rock3 (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>trigger (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>group (12)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Lab</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>bgHoverIcon (1)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>dollarPOs (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>sunAAA</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ <br>
+ox
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>voice</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>bookshelfAncientFilled</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>podExit (2)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>house (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>_posflood</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp (29)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>guitar</summary>
+ <br>
+Transform
+ <br>
+pa
+ <br>
+ox
+ </details>
+ <details>
+<summary>holdSecondary</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Time_Redwood_ExtraBig (7)</summary>
+ <br>
+Transform
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>tom</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ <br>
+oj
+ </details>
+ <details>
+<summary>Rock (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>instance Reserve (5)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Pillar (8)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>bed (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>BRIDGE</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+sc
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>gate</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Rock3 (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>AgentPos (3)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>WaterSplash</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>fixThrow</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cube (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>fragment (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>camfollow</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>pillar (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>teleport (1)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>pos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>roof (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Tile old</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>tradesensor (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+ss
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>pos (9)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>WildWestRock</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>fredich pos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Tile (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>saeule (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>clock_first</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+sr
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (60)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>pauseWagon2 B (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>instanceRocks (7)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>pointer_minute</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>house (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Custom (3)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (38)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Campfire (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>LegacyWheel_front_right</summary>
+ <br>
+Transform
+ <br>
+WheelCollider
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Spiky (3)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>wp gobbo (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Elanor (7)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Redwood</summary>
+ <br>
+Transform
+ <br>
+vp
+ </details>
+ <details>
+<summary>wp (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Spiky (3)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Marker_UndergroundCity</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>trigger (2)  dagger jaw</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>TransportRender</summary>
+ <br>
+Transform
+ <br>
+Camera
+ <br>
+zf
+ </details>
+ <details>
+<summary>WaterfallMist</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock3 (15)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Audio</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Point light (2)</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Rock_big (18)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>urne (1)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp_native (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>sit (21)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Spiky (1)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>randomItemCoconuts</summary>
+ <br>
+Transform
+ <br>
+qa
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>flare</summary>
+ <br>
+Transform
+ <br>
+LensFlare
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Fort Pater Peter</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+pa
+ <br>
+os
+ <br>
+NavMeshAgent
+ <br>
+CitizenAI
+ <br>
+lh
+ <br>
+or
+ </details>
+ <details>
+<summary>Rock (51)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Cel_Saturn</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+no
+ <br>
+LensFlare
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>pauseWagon2 B (2)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>athorSit</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Plane (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>fragment (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>trigger (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Orbit_Saturn</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>pos (2)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>bees (2)</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>baked (5)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>outpos1 (3)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>woodshack</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Sit pray (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ <br>
+tp
+ </details>
+ <details>
+<summary>300BC alt tolerant</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (13)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Point light (3)</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>yellowstonePond  </summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Campfire (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>general</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (64)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>ancient table (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>wp_nativebandit (13)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>platform 1 (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>gate</summary>
+ <br>
+Transform
+ <br>
+pa
+ </details>
+ <details>
+<summary>ancient forest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3 (42)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>mesh</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ <br>
+ud
+ </details>
+ <details>
+<summary>trigger (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>mountainLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cel_Earth</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+no
+ <br>
+LensFlare
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>HotSpring B (2)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (38)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>wp (30)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>platform 1 (17)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Pillar (6)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>AgentPos (7)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Terrain_Object</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Particle System (1)</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock3 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>fragment (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>WildWestRock B (3)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>torch (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>NutriaDoor</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+mh
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>underground (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+lc
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (27)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>ice (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>water 0</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>walkSound8</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>flag</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SkinnedMeshRenderer
+ <br>
+Cloth
+ </details>
+ <details>
+<summary>Rock3 (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>WildWestRock B</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>urnebig</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Seal closed</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock (57)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Point light (4)</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>1970</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>crimsonGang (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>ramponeshoot (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Waterfall</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>crystal big (2)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+ox
+ <br>
+pa
+ <br>
+Rigidbody
+ <br>
+pf
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (30)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>teleport (1)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Isladelostontosinv</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>effect_pos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Plane (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>interact</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+mo
+ <br>
+ox
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>bridge navmesh (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>platform 1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>computer</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>flowers Spiky</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp_native (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>Rock2 (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>wp Big (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>1800</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ </details>
+ <details>
+<summary>LegacyWheel_back_right</summary>
+ <br>
+Transform
+ <br>
+WheelCollider
+ <br>
+AudioSource
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>stardomeAlien</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>WaterfallAfter</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>fire</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ <br>
+Rigidbody
+ <br>
+Halo
+ <br>
+AudioSource
+ <br>
+mh
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>chasers3</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock_big (25)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>instanceSeagull (4)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Spiky (2)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>EventSystem</summary>
+ <br>
+Transform
+ <br>
+EventSystem
+ <br>
+StandaloneInputModule
+ <br>
+StandaloneInputModule
+ </details>
+ <details>
+<summary>Rock3 (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>HotSpring (2)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (20)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (37)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (40)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock3 (39)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Campfire (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>WaterReflectionSceneCamera</summary>
+ <br>
+Transform
+ <br>
+Camera
+ <br>
+Skybox
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wall (2)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>collision</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>Rock (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>From (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp_nativebandit (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>pillar (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Redwood</summary>
+ <br>
+Transform
+ <br>
+vp
+ </details>
+ <details>
+<summary>wp (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>rumble</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>From</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (84)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>cavepos3</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>instanceEagle (3)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>wp (29)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>instanceDesert (2)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>flag</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SkinnedMeshRenderer
+ <br>
+Cloth
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CarSpace</summary>
+ <br>
+Transform
+ <br>
+ccl
+ </details>
+ <details>
+<summary>WaterLevelControl</summary>
+ <br>
+Transform
+ <br>
+pq
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Quad (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>WildWestRock B (5)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>pauseWagon2 B</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>mountain</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Elanor (8)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>eyes</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock 1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>fire</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ <br>
+Rigidbody
+ <br>
+Halo
+ <br>
+AudioSource
+ <br>
+mh
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>AgentPos (9)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (50)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Elanor (6)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Sit pray</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ <br>
+tp
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (5)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>teleport</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>trigger (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>instanceSeagull (10)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>WildWestRock B (10)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>platform 1 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>repair</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+sz
+ </details>
+ <details>
+<summary>Rock_big only stone (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>NavMesh Link</summary>
+ <br>
+Transform
+ <br>
+NavMeshLink
+ </details>
+ <details>
+<summary>Rock (46)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>group (2)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>urnebig (4)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>crystal big (7)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+ox
+ <br>
+pa
+ <br>
+Rigidbody
+ <br>
+pf
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Tile river</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>exitpoint (1)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>COW WAR Grave</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3 (15)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>mountains</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>saeule (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>mountain</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>wp (25)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>ramponeshoot</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>talkPos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>wood</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>chair_Invisible 1 (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (46)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Marker_Old City</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>WaterLevel</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+tu
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Reverb Zone</summary>
+ <br>
+Transform
+ <br>
+AudioReverbZone
+ </details>
+ <details>
+<summary>Fort Pater Stefan</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+pa
+ <br>
+os
+ <br>
+NavMeshAgent
+ <br>
+CitizenAI
+ <br>
+lh
+ <br>
+or
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>flowers (5)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>baked (7)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Terrain_Outback</summary>
+ <br>
+Transform
+ <br>
+Terrain
+ <br>
+TerrainCollider
+ <br>
+ry
+ </details>
+ <details>
+<summary>chopPile (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>ice (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>instanceRocks (2)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Rock3 (22)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (12)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp_native (21)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Environment</summary>
+ <br>
+Transform
+ <br>
+id
+ </details>
+ <details>
+<summary>niglig2</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>crystal (5)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>MasterBuilding</summary>
+ <br>
+Transform
+ <br>
+sc
+ </details>
+ <details>
+<summary>Rock_big (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>instanceDesertRoot (1)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Point light (5)</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>wp wolf (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Coral Reef</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp (27)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>exit</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>flag</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SkinnedMeshRenderer
+ <br>
+Cloth
+ </details>
+ <details>
+<summary>wp (37)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>WaterLevel</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+tu
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>exp</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (38)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>WildWestRock B (11)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>urne (4)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>Plane (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>exit</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Empty</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>ambience_suburban (3)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>group (10)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Audio</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>pos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>cliff (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>carRespawn (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>bed</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Rock_big only stone (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>sun_moon side2</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (4)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>crabcaveMusic</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Redwood</summary>
+ <br>
+Transform
+ <br>
+vp
+ </details>
+ <details>
+<summary>bookshelfAncientFilled (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>urnebig (7)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>table</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Animator
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>tracker_1984</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Animator
+ <br>
+MeshCollider
+ <br>
+ro
+ <br>
+ox
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>heat</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>1940</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Athor_Pirate</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+os
+ <br>
+CitizenAI
+ <br>
+lh
+ <br>
+NavMeshAgent
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>WildWestRock B (7)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (29)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (35)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>WaterSpray</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>eyes</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>wp gobbo (15)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Point light (2)</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>tablet (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>chasers</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>DaycycleSytem</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>BookStand</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+iw
+ </details>
+ <details>
+<summary>wp (42)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Elanor (9)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Rock_long (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (23)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>wp gobbo (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock_big (21)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>To (2)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>fort (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock_big (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>chopPile</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>flowers (3)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>rocks (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock_big (15)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Marker_Park Hill</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>sound_Fall</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>urnebig (3)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>instanceDesert (7)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>seagulls (1)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>wp (40)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>tribals</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>prison</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>cavereverb</summary>
+ <br>
+Transform
+ <br>
+AudioReverbZone
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>wp_native (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Terrain_Object</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>WaterfallEffectMobile</summary>
+ <br>
+Transform
+ <br>
+ParticleSystemRenderer
+ <br>
+ParticleSystem
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wagonLod (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3 (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>pillar (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp_nativebandit (14)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock (14)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>crystal (3)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>instanceDesertRoot</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>lod</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Barred_door</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Door
+ <br>
+ox
+ <br>
+NavMeshObstacle
+ <br>
+BoxCollider
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>HunterNative</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+st
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+os
+ <br>
+or
+ <br>
+NavMeshAgent
+ <br>
+CitizenAI
+ </details>
+ <details>
+<summary>randomItemwood (2)</summary>
+ <br>
+Transform
+ <br>
+qa
+ </details>
+ <details>
+<summary>Rock_long</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Scene3</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Redwood</summary>
+ <br>
+Transform
+ <br>
+vp
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock_big (26)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>pos (11) gas</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>moonsphereAlien1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+ccf
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+mh
+ </details>
+ <details>
+<summary>Elanor (5)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>clock</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp swampMonster (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3 (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Marker_Dungeon</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>Rock (85)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (42)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>lod</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>pos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cube (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>car</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (56)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>athorPos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (43)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>cavereverb (2)</summary>
+ <br>
+Transform
+ <br>
+AudioReverbZone
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>1520 exit</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>instanceRaven (8)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>table</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (22)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>forestHill (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>guards</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>WildWestRock B (9)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>wp (43)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>flares</summary>
+ <br>
+Transform
+ <br>
+nb
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp (36)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>1990</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>cone (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+AudioSource
+ <br>
+AudioReverbZone
+ </details>
+ <details>
+<summary>outpos1 (7)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>pointer_hour</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>targettext</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>NatureAlt</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Spiky (1)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Rock3 (29)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>athorPos</summary>
+ <br>
+Transform
+ <br>
+pa
+ </details>
+ <details>
+<summary>linepref (10)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>_invHandle</summary>
+ <br>
+RectTransform
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Sealpos0</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>urne</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>instanceSeagull (6)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>Giant_Redwood_Custom (1)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>flowers (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Comic1A</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>spawn_fly</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>water 1</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Pillar (11)</summary>
+ <br>
+Transform
+ <br>
+sc
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>spiderwave2 (6)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>ice</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>Spiky</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>fixNear</summary>
+ <br>
+Transform
+ <br>
+ul
+ <br>
+Rigidbody
+ <br>
+AudioSource
+ <br>
+TrailRenderer
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>guard</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ <br>
+ud
+ </details>
+ <details>
+<summary>Time_Redwood_ExtraBig (6)</summary>
+ <br>
+Transform
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>pillar (16)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>BookStand</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+iw
+ </details>
+ <details>
+<summary>barLower</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Elanor (6)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>wall (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>flowers (2)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>To (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>edwardSewerAdventure</summary>
+ <br>
+Transform
+ <br>
+pa
+ </details>
+ <details>
+<summary>Instance_ArkOre</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+pa
+ <br>
+pf
+ </details>
+ <details>
+<summary>post (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (75)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (27)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>yellowstonePond || walkSound9</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>flowers Spiky (4)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Noir</summary>
+ <br>
+Transform
+ <br>
+wq
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>water</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3 (58)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>FloodEffects</summary>
+ <br>
+Transform
+ <br>
+ccl
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>scandistance</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock4 (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>plains</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (35)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Lamp</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>eyes</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>motorsound</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+sz
+ </details>
+ <details>
+<summary>Hats</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>chopPile (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (48)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>pos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Rock (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>yellowstonePond </summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Redwood</summary>
+ <br>
+Transform
+ <br>
+vp
+ </details>
+ <details>
+<summary>mesh</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ <br>
+ud
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Weather_1</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>wp_native (16)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cube (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>WaterReflectionFirstPersonCharacter</summary>
+ <br>
+Transform
+ <br>
+Camera
+ </details>
+ <details>
+<summary>ambience_suburban</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>Point light (2)</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Medal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Animator
+ <br>
+MeshCollider
+ <br>
+ro
+ <br>
+ox
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (38)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>CurItem</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ <br>
+kh
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>bees (1)</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>_Marker_Beach</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>Rock (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>NewsPapers</summary>
+ <br>
+Transform
+ <br>
+oo
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock4 (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock2 (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>chair Trade</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>ice (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>escapepos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>bed_sleep (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Rock3 (43)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>randomItemCoconuts (10)</summary>
+ <br>
+Transform
+ <br>
+qa
+ </details>
+ <details>
+<summary>Terrain_Object</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3 (41)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>basepos2</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>alienSun0</summary>
+ <br>
+Transform
+ <br>
+LensFlare
+ </details>
+ <details>
+<summary>Elanor (3)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>group (6)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>spiderwave2 (2)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>coral</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (30)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>mountainLOD_001</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>post city</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>wood</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (4)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>WaterLevel</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+tu
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (39)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>eyes</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>mountainLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>spiderwave2</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>WeaponHold</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>carRespawn (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock4 (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>instance Reserve (2)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>table</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>yellowstonePond || walkSound9</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Audio</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>desert</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>sewerounds</summary>
+ <br>
+Transform
+ <br>
+xm
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (49)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>light (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3 (18)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>gate (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>TitleScreen</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+qk
+ </details>
+ <details>
+<summary>platform 1 (12)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>WaterMist</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>crimsonGang</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>gobbos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Plane (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (11)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wagonLod</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>flowers Spiky (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Elanor (8)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>seagulls</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Terrain_Object</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>smoke (1)</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>1500s</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>bed (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>woodshack (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>fixSpawnItem</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>1520</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>pos (3)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (39)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>ancient City 1000BC</summary>
+ <br>
+Transform
+ <br>
+sc
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (27)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>elevatorLook</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>crater (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ss
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>WildWestRock B (3)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>bees (3)</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>waypoint (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>waypoint (3)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>hoverboost</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>flag</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SkinnedMeshRenderer
+ <br>
+Cloth
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>eyes</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>tom</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ <br>
+oj
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Time_Redwood_ExtraBig (9)</summary>
+ <br>
+Transform
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock (66)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>guard</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ <br>
+ud
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wolfs</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+mh
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Woodpatch</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Sit</summary>
+ <br>
+Transform
+ <br>
+pa
+ <br>
+ox
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>WaterLevel</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+tu
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock_big (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>WildWestRock B (8)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>WildWestRock B (7)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (38)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (39)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>wp (57)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3 (49)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Custom</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>coral2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>WaterSpray</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock3 (12)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+mh
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>coral2 (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Terrain_Object</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (36)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Elanor (7)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>escapePod</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>cam-space</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ss
+ </details>
+ <details>
+<summary>group (3)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>shopMisc</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Audio</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>1700s priory</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Spiky (1)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>pos (2)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp_native (22)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3 (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>ob</summary>
+ <br>
+Transform
+ <br>
+pa
+ </details>
+ <details>
+<summary>baked (9)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>lastpos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>BookStand marshes 2</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (44)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>pillar (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>torch</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>chopPile (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>pos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Elanor (6)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Stage2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (41)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>entrance (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>entrance (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Time_Redwood_ExtraBig (8)</summary>
+ <br>
+Transform
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>barredway</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>wp_native (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>urnebig (5)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (15)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Dollar</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>AnimalInstance</summary>
+ <br>
+Transform
+ <br>
+sc
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>1NoTime World</summary>
+ <br>
+Transform
+ <br>
+sc
+ <br>
+sd
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>heatalarm</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+sz
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>SpiderCoveMap</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (36)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>coral2 (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock (53)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>entrance</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>code</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+oz
+ <br>
+ky
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>torch</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>fragment</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock_long (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>fragment</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>pillar (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>group (8)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (39)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (40)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>randomItemwood</summary>
+ <br>
+Transform
+ <br>
+qa
+ </details>
+ <details>
+<summary>Rock</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>moonsphereAlien</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+ccf
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>ambience_suburban (1)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>instanceEagle (2)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>wp (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>pineIslandChunkBlock</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (23)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>bark (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>foxes</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>TheLastStage</summary>
+ <br>
+Transform
+ <br>
+xb
+ </details>
+ <details>
+<summary>sit_ale</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>door (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>trigger</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Caldera</summary>
+ <br>
+Transform
+ <br>
+sc
+ </details>
+ <details>
+<summary>wp gobbo</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp_native (23)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>group (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>torch (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (37)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (50)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>carPosPL</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>escapePod</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>hill</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp gobbo (14)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>chair_Invisible 1 (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>carPosCD</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (43)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>stonetiki2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>group (8)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>fence2 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ <br>
+BoxCollider
+ <br>
+jz
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>pos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock (68)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock (17)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>1800</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ <br>
+ud
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (48)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock (26)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>link</summary>
+ <br>
+Transform
+ <br>
+NavMeshLink
+ </details>
+ <details>
+<summary>climb1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>michaelMeet</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>table</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>chaserTarget</summary>
+ <br>
+Transform
+ <br>
+ok
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>edorgpos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>nature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (3)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock4 (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>athorFixPos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>EdwardSit</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (18)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rocks</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>interior</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (30)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>store</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Point light (3)</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp_nativebandit</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Audio Source</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Marker_AntiAir</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>teleport (1)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>WildWestRock C</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>group (8)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Rock_long (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>fragment (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>bubble</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+AudioSource
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>ramponeshoot</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>torch (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (53)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>stonetiki</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>special</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>smoke</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (24)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>spawn_ac</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp (13)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>mountainLOD_001</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Campfire (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>ShermanEscape</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Saloon (2)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>pos (5)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>AgentPos (18)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>FortDunGuard</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+pa
+ <br>
+os
+ <br>
+NavMeshAgent
+ <br>
+CitizenAI
+ <br>
+lh
+ <br>
+ws
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>eggs (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>yellowstonePond || walkSound9</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (25)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>church</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>instanceRocks (9)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>saloonPos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>group (5)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>instance Reserve (9)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>wp (44)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>ice (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>teleport</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp_native (26)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock_big (14)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>patrickRock</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>bookshelfAncientFilled (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>WaterSplash</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>instanceSeagull (8)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>Fredich Young</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+os
+ <br>
+st
+ <br>
+CitizenAI
+ <br>
+NavMeshAgent
+ <br>
+or
+ </details>
+ <details>
+<summary>tracker_1884</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Animator
+ <br>
+MeshCollider
+ <br>
+ro
+ <br>
+ox
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>farcity</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>SwampTile (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>eyes</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>AnimalList</summary>
+ <br>
+Transform
+ <br>
+io
+ </details>
+ <details>
+<summary>ancient table</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>wp (43)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wagonLod (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>mountainLOD_002</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>chopPile (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Redwood</summary>
+ <br>
+Transform
+ <br>
+vp
+ </details>
+ <details>
+<summary>wp (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Terrain_Object</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Image (2)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>sun_moon</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>depthdeprecated</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp Big (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>shopMisc</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wagonLod</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>1870 inv</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>carRespawn (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (39)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>bed_sleep (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>obstacle</summary>
+ <br>
+Transform
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>torch (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock (60)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>-1000</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Campfire</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>bookshelfAncientFilled (10)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>eggs</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>prison</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Quad (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (29)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>group (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>urnebig (8)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>wp gobbo (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>sensor</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ss
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp gobbo (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>crystal big (6)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+ox
+ <br>
+pa
+ <br>
+Rigidbody
+ <br>
+pf
+ </details>
+ <details>
+<summary>WaterLevel</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+tu
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>ice (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>Rock3 (61)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>PreHistoric Forest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>fence2 (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ <br>
+BoxCollider
+ <br>
+jz
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>westtrain1</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>flag</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SkinnedMeshRenderer
+ <br>
+Cloth
+ </details>
+ <details>
+<summary>urne (1)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>Elanor (5)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Plane (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Woodpatch (6)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp_nativebandit (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>exit (1)  hole</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (10)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>fragment (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>westwoodOffice</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>spiderwave2 (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>bgSpeed</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ <br>
+kh
+ </details>
+ <details>
+<summary>coral (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>nutriaexit</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (41)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>HotSpring</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>teleport</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>crabs</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>FortDunGuard (2)</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+pa
+ <br>
+os
+ <br>
+NavMeshAgent
+ <br>
+CitizenAI
+ <br>
+lh
+ <br>
+ws
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock (35)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>monster</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>StJude (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+mo
+ <br>
+ox
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>instanceRaven (11)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>CarData</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>instanceDesert (4)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp_nativebandit (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>WildWestRock B (13)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>AgentPos (2)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (6)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wolfs before</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Comic1</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>basepos3Upstairs</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>ice</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>lod</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>music</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>To</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (14)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>mountainLOD_001</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (42)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Tile old (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>instanceRaven (1)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>wp Big (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary> marvin Sit pray (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ <br>
+tp
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Marker_Caverns</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>pillar (13)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>BRIDGE (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>trigger (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Terrain</summary>
+ <br>
+Transform
+ <br>
+sc
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Tile old</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>westwoodStand</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>AgentPos (10)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (41)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>mountainLOD_001</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (12)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>WaterfallEffect</summary>
+ <br>
+Transform
+ <br>
+ParticleSystemRenderer
+ <br>
+ParticleSystem
+ <br>
+LODGroup
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (21)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>coral (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>lod</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>instanceRaven (5)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>urne (3)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>wp (26)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>GeySir</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+xm
+ </details>
+ <details>
+<summary>Elanor (8)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>AgentPos (20)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (10)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>wp (23)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>1520 spawnkey</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (43)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>bookshelfAncientFilled (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Quad</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (21)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>1870</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wall (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>ItemMain</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Spiky (1)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>sheepHead</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>pillar (12)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Elanor (8)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock (89)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Plane (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>prison Clint</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cel_Uranus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+no
+ <br>
+LensFlare
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp (52)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock4 (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (20)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock (52)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>urnebig (4)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>fragment (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>HotSpring B</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Spiky (3)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>1870</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock_big only stone (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>yellowstonePond || walkSound9</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>candle_small</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>gornpos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>playerLastStep (3)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>buzzSound</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+sz
+ </details>
+ <details>
+<summary>barredway</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3 (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (42)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>pos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>platform 1 (15)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Spiky (2)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (53)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>prison (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>crabManMeeting</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Camera</summary>
+ <br>
+Transform
+ <br>
+Camera
+ <br>
+MeshRenderer
+ <br>
+cae
+ </details>
+ <details>
+<summary>mountainLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wall</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>From (2)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (39)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Orbit_Mars</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (5)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>woodshack (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock_big (10)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (38)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Elanor (1)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Rock (63)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp_native (17)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Time_Redwood_ExtraBig (2)</summary>
+ <br>
+Transform
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>clock</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>SwampTile (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>fire</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ <br>
+Rigidbody
+ <br>
+Halo
+ <br>
+AudioSource
+ <br>
+mh
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>1800 (2)</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ </details>
+ <details>
+<summary>randomItemCoconuts (9)</summary>
+ <br>
+Transform
+ <br>
+qa
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>sword (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Tile old</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Elanor (5)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>house (14)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Redwood</summary>
+ <br>
+Transform
+ <br>
+vp
+ </details>
+ <details>
+<summary>Item</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>wp (37)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>guard</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ <br>
+ud
+ </details>
+ <details>
+<summary>wp (38)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Orbit</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>playerLastStep</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>Costume</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Rock3 (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Marker_Sandycave</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>eggs (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>monster</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+AudioSource
+ <br>
+ok
+ <br>
+NavMeshAgent
+ <br>
+AudioSource
+ <br>
+pa
+ <br>
+Light
+ </details>
+ <details>
+<summary>Rock3 (46)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>coral (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Speed</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>DragonCave</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>pillar (17)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Audio</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp_native (20)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>cavepos2</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>store_look</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>mountainLOD_001</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Cel_Venus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+no
+ <br>
+LensFlare
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Blueprint_Cake</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Blueprint
+ <br>
+ox
+ <br>
+Rigidbody
+ <br>
+BoxCollider
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Redwood</summary>
+ <br>
+Transform
+ <br>
+vp
+ </details>
+ <details>
+<summary>carRespawn (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>meeting</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>sword</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+AudioSource
+ <br>
+qc
+ </details>
+ <details>
+<summary>Item (1)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (6)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Elanor (2)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock (36)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (43)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Tracked</summary>
+ <br>
+Transform
+ <br>
+xg
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>UGCreatures</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Campfire</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>WildWestRock B (8)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>fragment</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>urnebig (2)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>Sit pray (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ <br>
+tp
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>cavemeet</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (37)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>door</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>HotSpring (3)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>instanceRocks (6)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (44)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Tile old</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Elanor (8)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>end</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (18)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Audio</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>targettext</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (15)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Buttons</summary>
+ <br>
+Transform
+ <br>
+pa
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>WaterLevel</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+tu
+ </details>
+ <details>
+<summary>wp_native (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>tom</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>group (7)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cube (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>fixFar</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>light (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>AthorCode</summary>
+ <br>
+Transform
+ <br>
+pg
+ <br>
+uy
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (59)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>fragment</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>exit (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>walkSound9</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>crystal (10)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Elanor</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>AgentPos (12)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>group (6)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (61)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>moon</summary>
+ <br>
+Transform
+ <br>
+sc
+ </details>
+ <details>
+<summary>tablet (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>Health (1)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>instanceRaven (7)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>Rock (48)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>tracker_2004</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Animator
+ <br>
+MeshCollider
+ <br>
+ro
+ <br>
+ox
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock_big</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Elanor (8)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>carRespawn (15)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock (45)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>dungeon</summary>
+ <br>
+Transform
+ <br>
+sc
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>saeule (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>wp (45)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+mh
+ </details>
+ <details>
+<summary>wp (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Spiky (3)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>wp (29)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>fragment (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>DammStage3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Marker_RooverDam</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (2)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>group (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>entrance (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>instance Reserve (4)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>rocks</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>wp (45)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>torch</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>1790</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Elanor (9)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Ancient City</summary>
+ <br>
+Transform
+ <br>
+sc
+ </details>
+ <details>
+<summary>platform 1 (16)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Rock (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Stage3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3 (22)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wall (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Rock (47)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>door (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (56)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Terrain_Object</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>pos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>prison (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock (88)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>clock</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Animator
+ <br>
+BoxCollider
+ <br>
+LensFlare
+ </details>
+ <details>
+<summary>crimsonGang</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3 (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>preflood7</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Target 2</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3 (12)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (43)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>sit _ale (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>pos (3)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (7)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock 1 (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (52)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>WaterRipples</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (16)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>trigger (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>health_heal</summary>
+ <br>
+Transform
+ <br>
+qg
+ </details>
+ <details>
+<summary>Rock_big (27)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (17)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>sit (22)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Rock_big (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp_native (14)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>platform 1 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>JetSpace</summary>
+ <br>
+Transform
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Custom (4)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Quest</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>tabernaculum</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>candle_small</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>HealthHeart</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>WaterRipples</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>group (11)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>stardome</summary>
+ <br>
+Transform
+ <br>
+rh
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Spiky (1)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Rock (18)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Plane (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>yellowstonePond || walkSound9</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>WildWestRock C</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Audio</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>googles</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>WaterLevel</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+tu
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>GrafittiSpawner</summary>
+ <br>
+Transform
+ <br>
+md
+ </details>
+ <details>
+<summary>group (3)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (40)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>staticHazard</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+LODGroup
+ <br>
+ox
+ <br>
+Hazard
+ </details>
+ <details>
+<summary>Plane (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>candle 1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>edwiesewie0</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>instance Reserve (6)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Terrain_Sand</summary>
+ <br>
+Transform
+ <br>
+Terrain
+ <br>
+TerrainCollider
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Fort Marvin</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+pa
+ <br>
+os
+ <br>
+NavMeshAgent
+ <br>
+CitizenAI
+ <br>
+lh
+ <br>
+ou
+ <br>
+st
+ <br>
+or
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>yellowstonePond </summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>MatControl</summary>
+ <br>
+Transform
+ <br>
+nl
+ <br>
+mf
+ <br>
+nu
+ </details>
+ <details>
+<summary>bgReactor</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>flag</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SkinnedMeshRenderer
+ <br>
+Cloth
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Terrain_Object</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (16)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>TimeEvents</summary>
+ <br>
+Transform
+ <br>
+se
+ </details>
+ <details>
+<summary>Waterfall</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock3 (44)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>blackFade</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>crimsonGang</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>FallenRocks</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp gobbo (17)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Plane (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>wall (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>wp_nativebandit (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>crystal (8)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>urne (2)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>cavepos8</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Elanor (4)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>waypoint</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3 (18)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Tile river (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>AlienMoonOrbit</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Woodpatch (4)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>pillar (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>chair_Invisible 1 (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>torch (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>group (5)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>WaterLevel</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+tu
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp_native (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>BookStand Adventures Part III</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Tile (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>BookStand</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+iw
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>saeule</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Sit pray (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ <br>
+tp
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>randomItemwood</summary>
+ <br>
+Transform
+ <br>
+qa
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+mh
+ </details>
+ <details>
+<summary>mountain</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>flowers Spiky (2)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>DangerSign_001</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+LODGroup
+ <br>
+jz
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Plane (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CarRespawns</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (20)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp_native (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>code (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+oz
+ <br>
+ky
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Marker_Camp</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>cliff</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Particle System (1)</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>mountainLOD_001</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>smoke (1)</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>basepos1</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Icon</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Orbit_Jupiter</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>FogControl</summary>
+ <br>
+Transform
+ <br>
+lw
+ </details>
+ <details>
+<summary>door (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>roof</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>carRespawn (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>group (3)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>platform 1 (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>altar</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Animator
+ <br>
+BoxCollider
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+ox
+ </details>
+ <details>
+<summary>wagonLod</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>chopPile (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>eyes</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>house (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>walkSound9</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Plane (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (30)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>cavereverb (1)</summary>
+ <br>
+Transform
+ <br>
+AudioReverbZone
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>arena</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>instanceDesert (3)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>prison</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>pos (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Spiky (3)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>pillar (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>yellowstonePond || walkSound9</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>elevator</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>sensor</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ss
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Time_Redwood_ExtraBig (14)</summary>
+ <br>
+Transform
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>teleport</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>group (9)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (77)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>carRespawn</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wave1 (3)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Marker_Ancient Ruins</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>crystal big</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+ox
+ <br>
+pa
+ <br>
+Rigidbody
+ <br>
+pf
+ </details>
+ <details>
+<summary>WaterLevel</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+tu
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>willowtrees</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>chair_Invisible 1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>tutorial</summary>
+ <br>
+RectTransform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>health</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>entrancepoint</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>BookStand monch</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock_big (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Spiky (2)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>chopPile</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock (49)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>HotSpring (4)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Marker_Old Forest</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>wp (44)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>group (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (35)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>walkSound9</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Elanor (6)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>seagulls (2)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>firepos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (10)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Orbit_Uranus</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>chair (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>light (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>||OCEAN WATER||</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+cbt
+ <br>
+MirrorReflection
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock_big (20)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>willowTree</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+vp
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Tile reserve water</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>bed_sleep</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>AgentPos (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Pos_Earth </summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>prison</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock (15)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>group (14)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Tile young</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>partyplace</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>playersit</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (81)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>WildWestRock B (17)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>carRespawn (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (7)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CausticsProjector (1)</summary>
+ <br>
+Transform
+ <br>
+Projector
+ <br>
+vz
+ </details>
+ <details>
+<summary>crosses (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>MatUVScroll</summary>
+ <br>
+Transform
+ <br>
+qw
+ <br>
+qw
+ <br>
+qw
+ <br>
+qw
+ <br>
+qw
+ <br>
+qw
+ <br>
+qw
+ <br>
+qw
+ <br>
+qw
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Pillar</summary>
+ <br>
+Transform
+ <br>
+sc
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock4 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (21)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>edwiesewie2</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Point light (2)</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Elanor (7)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>WaterSpray</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock3 (14)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock_big (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock_big (30)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>WildWestRock B (6)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>pauseWagon2 B (3)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>walkSound9</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>platipos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>axe</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>pos (2)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (8)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>pillar (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (35)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>Slots</summary>
+ <br>
+RectTransform
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>crystal big (8)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+ox
+ <br>
+pa
+ <br>
+Rigidbody
+ <br>
+pf
+ </details>
+ <details>
+<summary>Levelfollow</summary>
+ <br>
+Transform
+ <br>
+vz
+ </details>
+ <details>
+<summary>DragonPos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>InstanceReserve</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Marker_Big Old Forest</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>mesh0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Events</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>wp gobbo (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>preflood5</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (25)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Woodpatch (5)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>Rock_big (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>platform 1 (10)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>ramponeshoot (2)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>1980</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (36)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>bridge navmesh (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (41)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Marker_LookoutFort</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>randomItemCoconuts (7)</summary>
+ <br>
+Transform
+ <br>
+qa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock_big (24)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>tradesit</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>guard</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ <br>
+ud
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock (70)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>HotSpring B (3)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Rock 1 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>FortDunGuard (4)</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+pa
+ <br>
+os
+ <br>
+NavMeshAgent
+ <br>
+CitizenAI
+ <br>
+lh
+ <br>
+ws
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>carRespawn (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>pos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3 (65)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ </details>
+ <details>
+<summary>Redwood</summary>
+ <br>
+Transform
+ <br>
+vp
+ </details>
+ <details>
+<summary>Milkyway</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>AgentPos (17)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>sit_eromburStuck</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>fragment</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>marvinMidPath</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>stonetiki2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Audio</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>Redwood</summary>
+ <br>
+Transform
+ <br>
+vp
+ </details>
+ <details>
+<summary>randomItemCoconuts (3)</summary>
+ <br>
+Transform
+ <br>
+qa
+ </details>
+ <details>
+<summary>edward0</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>pos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>underwater_sound</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+AudioReverbZone
+ </details>
+ <details>
+<summary>crystal big (9)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+ox
+ <br>
+pa
+ <br>
+Rigidbody
+ <br>
+pf
+ </details>
+ <details>
+<summary>wp_native (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>dollarPOs</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>crystal (1)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+ox
+ <br>
+pa
+ <br>
+Rigidbody
+ <br>
+pf
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ss
+ </details>
+ <details>
+<summary>office</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>mesh</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>house (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>house (15)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Cube (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>turtles</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>urnebig (1)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>instanceSeagull</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>Plane (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Pillar (4)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>instanceNature</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>WestwoodPos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (38)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>moonsphere preflood</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+ox
+ </details>
+ <details>
+<summary>Rock (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Instance_ArkOre (2)</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+pa
+ <br>
+pf
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock_big</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>torch (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>1870cookie</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Weather_3</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>shopMisc</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Pillar (7)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Reverb Zone</summary>
+ <br>
+Transform
+ <br>
+AudioReverbZone
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>chair_Invisible 1 (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (42)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>bed (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>light</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>chaserBC</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp_nativebandit (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Comic2</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>sunshaft</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>foxes</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (47)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>teleport (1)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>TeleSpace</summary>
+ <br>
+Transform
+ <br>
+LineRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>mountainLOD_001</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (13)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>fragment (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>fixNpcSpawn</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp Big (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>pos (6)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>chair_Invisible 1 (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>tribal_town</summary>
+ <br>
+Transform
+ <br>
+sc
+ </details>
+ <details>
+<summary>wp (17)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wall (3)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>tablet (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>wp (47)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>health_heal</summary>
+ <br>
+Transform
+ <br>
+qg
+ </details>
+ <details>
+<summary>forestHill</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>saeule (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Rock3 (35)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>tradesensor</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+ss
+ </details>
+ <details>
+<summary>Rock3 (13)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+mh
+ </details>
+ <details>
+<summary>Audio</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>exit (1) dagger jaw</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>entrance</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (23)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>WildWestRock B (1)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>instanceRocks (3)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>WildWestRock B (16)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>FortDunGuard (5)</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+pa
+ <br>
+os
+ <br>
+NavMeshAgent
+ <br>
+CitizenAI
+ <br>
+lh
+ <br>
+ws
+ </details>
+ <details>
+<summary>crate (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>cavepos1</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>clock</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ <br>
+qm
+ </details>
+ <details>
+<summary>Rock (83)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>basepos0</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp_nativebandit (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Cube (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>WildWest</summary>
+ <br>
+Transform
+ <br>
+tv
+ </details>
+ <details>
+<summary>wp (27)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock_big (12)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>trigger</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>speedLines</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+mh
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>lod</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>eyes</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (9)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>FigurineStand</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>_audio</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+AudioReverbZone
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (8)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>shopMisc</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>flowers Spiky (3)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp (21)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock_big only stone (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (7)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>fragment (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>fragment (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>instance Reserve</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (22)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>1800 (1)</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>wp (38)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>HotSpring (1)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>FreeroamStart</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>AgentPos (13)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>baked (3)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Rock3 (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>wp (37)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Rock3 (26)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>pos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>WaterMist</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp_nativebandit (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Dence Forest</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ <br>
+AudioReverbZone
+ </details>
+ <details>
+<summary>mountainLOD_001</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (15)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>pillar (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>outpos1 (2)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>FortDunGuard (7)</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+pa
+ <br>
+os
+ <br>
+NavMeshAgent
+ <br>
+CitizenAI
+ <br>
+lh
+ <br>
+ws
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Rock (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock_long</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>baked (8)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Barred_door</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Door
+ <br>
+ox
+ <br>
+NavMeshObstacle
+ <br>
+BoxCollider
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>smoke_brakes</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3 (17)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>FogSectors</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>smokepoint</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (3)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Elanor (7)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>water</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>exitpoint</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Rock (72)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (25)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>escapepos (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>pineIslandChunkBlock (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (74)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock (79)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>wp (29)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>LeftWing</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>CloudLayer</summary>
+ <br>
+Transform
+ <br>
+yh
+ </details>
+ <details>
+<summary>fragment</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Doors1750</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>door</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (13)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>1640</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>bookshelfAncientFilled (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (48)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>crimsonGang</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>carRespawn (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3 (54)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>spiders</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>ice (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Doors1500</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wall</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>door</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>AgentPos (4)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>randomItemCoconuts (4)</summary>
+ <br>
+Transform
+ <br>
+qa
+ </details>
+ <details>
+<summary>pillar (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Pillar (1)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>ACManLevel</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>trees</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>westwoodPos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Targettext</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>Rock (90)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>coral (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>post</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>instanceRaven (4)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>Rock_long (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (11)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Audio</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>wp swampMonster</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>topmountain</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp_native (24)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Fort Brother Peter</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+pa
+ <br>
+os
+ <br>
+NavMeshAgent
+ <br>
+CitizenAI
+ <br>
+lh
+ <br>
+or
+ </details>
+ <details>
+<summary>carRespawn (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>underground city</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+lc
+ </details>
+ <details>
+<summary>wall (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>preflood2</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>AgentPos (19)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>group (4)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (14)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>spiderwave2 (4)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>house (10)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock (91)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>1800</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ </details>
+ <details>
+<summary>wp (43)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp gobbo (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>baked (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>platform 1 (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Rock3 (46)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock (64)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp_nativebandit (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock_big (23)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>woodchop sit</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>seaChunks</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>chopPile (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (12)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Wheel</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>escapePod</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>randomItemCoconuts (2)</summary>
+ <br>
+Transform
+ <br>
+qa
+ </details>
+ <details>
+<summary>urnebig (10)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (11)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>baked (2)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>spawn_fly (1)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>wp (35)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>house (12)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock (67)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Time_Redwood_ExtraBig (3)</summary>
+ <br>
+Transform
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>debris</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wall (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Spiky</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Target</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>sound</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+AudioReverbZone
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock4 (10)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>instanceRocks (8)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Rock3 (16)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>AgentPos (22)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>playerLastStep (2)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>mesh0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Point light (3)</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Audio</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Time_Redwood_ExtraBig (4)</summary>
+ <br>
+Transform
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Plane (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Spiky (3)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>torch (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>outpos1 (5)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Rock (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp Big</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Rock (56)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock (86)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>trigger (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3 (14)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>walkSound9</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (2)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>job</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>pillar (15)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (43)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>Quad</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock4</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (36)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Spiky</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>wp (49)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Seal (13)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>staticHazard (1)</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+LODGroup
+ <br>
+ox
+ <br>
+Hazard
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>crashCrash</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+sn
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>instanceRaven (10)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>torch (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>fragment</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock_big only stone</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>edwiesewie3</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>WormholeSphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+qw
+ <br>
+qw
+ <br>
+qw
+ <br>
+qw
+ <br>
+rk
+ </details>
+ <details>
+<summary>flares</summary>
+ <br>
+Transform
+ <br>
+nb
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>gate (5)</summary>
+ <br>
+Transform
+ <br>
+BlastDoor
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>fire</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ <br>
+Rigidbody
+ <br>
+Halo
+ <br>
+AudioSource
+ <br>
+mh
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>DriverFrontPos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>mesh0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wall (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>instanceRaven</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>mountainLOD_001</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Weather</summary>
+ <br>
+Transform
+ <br>
+vj
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Item</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>trigger</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (23)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3 (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>AgentPos (15)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>_audio (2)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+AudioReverbZone
+ </details>
+ <details>
+<summary>mesh</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ <br>
+ud
+ </details>
+ <details>
+<summary>targettext</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>WildWestRock B (2)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock_long (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Reverb Zone</summary>
+ <br>
+Transform
+ <br>
+AudioReverbZone
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>teleport (1)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>wolfsPelt (1)</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>cavepos5</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (14)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>instanceRaven (2)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>fort</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>LegacyWheel_back_left</summary>
+ <br>
+Transform
+ <br>
+WheelCollider
+ <br>
+AudioSource
+ <br>
+sz
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Comic3</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (3)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (36)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>underground</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+lc
+ </details>
+ <details>
+<summary>Marker_Hotsprings</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>torch (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Athor</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+os
+ <br>
+CitizenAI
+ <br>
+lh
+ <br>
+pa
+ <br>
+NavMeshAgent
+ </details>
+ <details>
+<summary>TargetFrameRate</summary>
+ <br>
+Transform
+ <br>
+vk
+ </details>
+ <details>
+<summary>instanceRocks (5)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>preflood3</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (45)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>Used</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>WaterSplash</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Pillar (2)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>spidersAudio</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+AudioReverbZone
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>happy</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>eggs (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>UseItem</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Rock_big (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (27)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock (38)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock_big (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>bed (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Rock_long (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>preflood1</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Barred_door inactive</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+NavMeshObstacle
+ <br>
+AudioSource
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>vaultdoor</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Quest</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>tablet city (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>chopPile (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>tablet</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Woodpatch (3)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>wp (41)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Targettext (1)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>ded (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+Light
+ <br>
+ccf
+ </details>
+ <details>
+<summary>instanceSeagull (1)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (44)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock_long (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>coral (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>bridge navmesh</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>underground</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+sc
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>wagonLod</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Health</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Orbit_Neptun</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Rock_big (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (30)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>crystal big (3)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+ox
+ <br>
+pa
+ <br>
+Rigidbody
+ <br>
+pf
+ </details>
+ <details>
+<summary>flag</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SkinnedMeshRenderer
+ <br>
+Cloth
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock_big only stone (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Cel_Neptun</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+no
+ <br>
+LensFlare
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>bed (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>HouseDun</summary>
+ <br>
+Transform
+ <br>
+wk
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>Fort Stefan</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+pa
+ <br>
+os
+ <br>
+NavMeshAgent
+ <br>
+CitizenAI
+ <br>
+lh
+ <br>
+or
+ </details>
+ <details>
+<summary>Rock3 (21)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>carPos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>group (5)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Redwood</summary>
+ <br>
+Transform
+ <br>
+vp
+ </details>
+ <details>
+<summary>Audio</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock_long (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>cavereverb (3)</summary>
+ <br>
+Transform
+ <br>
+AudioReverbZone
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>WaterRipples</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>walkSound9</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock 1 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock_long (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Instance_ArkOre (1)</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+pa
+ <br>
+pf
+ </details>
+ <details>
+<summary>Rock4 (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>prison Henry</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>group (4)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>cuttingroomTrigger</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>cape</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ </details>
+ <details>
+<summary>Plane (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock (78)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Plane (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>crystal (9)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp gobbo (16)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>carAccelerator</summary>
+ <br>
+Transform
+ <br>
+ic
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Damm</summary>
+ <br>
+Transform
+ <br>
+sc
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>pillar (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>door (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>wolfs alt</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>crimsonGang</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>300bc</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (24)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>shooting</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (20)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>bees (4)</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>WaterfallEffectEastMobile</summary>
+ <br>
+Transform
+ <br>
+ParticleSystemRenderer
+ <br>
+ParticleSystem
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Woodpatch (1)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>AdditionalWater</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock3 (45)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (43)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>spawnAle</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock_big (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (38)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (24)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>spiders alt</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>tablet (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>MoonOrbit</summary>
+ <br>
+Transform
+ <br>
+ccl
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>instanceRaven (3)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>wp (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3 (49)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Indicator</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Giant_Redwood_Custom (6)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>pillar (14)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>coral2 (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>cavepos7</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>WaterSpray</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>baked</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Rock3 (47)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>teleport (1)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Plane (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>bark (1)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>water fisherbay</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>AgentPos (6)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>OldSeaMap</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (41)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+mh
+ </details>
+ <details>
+<summary>wp (54)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>baked (4)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>behindBars</summary>
+ <br>
+Transform
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>shopMisc</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>pillar</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>marvinStandoff</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp (36)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock (10)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>stonetiki4</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>PirateBartenderInAction</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+pa
+ <br>
+os
+ <br>
+NavMeshAgent
+ <br>
+CitizenAI
+ <br>
+lh
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>wp (40)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>music</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>shopMisc</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Audio</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>mesh</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock_big</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>randomItemCoconuts (11)</summary>
+ <br>
+Transform
+ <br>
+qa
+ </details>
+ <details>
+<summary>yellowstonePond </summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>LegacyWheel_front_left</summary>
+ <br>
+Transform
+ <br>
+WheelCollider
+ <br>
+AudioSource
+ <br>
+sz
+ </details>
+ <details>
+<summary>wp (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3 (51)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>carRespawn (12)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>OldSeaMap (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>targettext (3)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ <br>
+kh
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>ded (1)</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ <br>
+gi
+ </details>
+ <details>
+<summary>waitForMe</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>capedunStarFade</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>islaexit</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>light</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>outpos1 (4)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>audi</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>SwampTile (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>FortDunGuard (1)</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+pa
+ <br>
+os
+ <br>
+NavMeshAgent
+ <br>
+CitizenAI
+ <br>
+lh
+ <br>
+ws
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>bed_sleep (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>wp (61)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Health (2)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>carRespawn (13)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>FirstPersonCharacter</summary>
+ <br>
+Transform
+ <br>
+Camera
+ <br>
+AudioListener
+ <br>
+FlareLayer
+ <br>
+cbi
+ <br>
+cbg
+ <br>
+cbg
+ <br>
+cag
+ <br>
+ccq
+ <br>
+zf
+ <br>
+UseItem
+ <br>
+cap
+ <br>
+AudioSource
+ <br>
+jg
+ <br>
+cbc
+ <br>
+caw
+ <br>
+cbc
+ <br>
+cao
+ <br>
+pa
+ <br>
+car
+ <br>
+car
+ <br>
+car
+ <br>
+car
+ <br>
+caf
+ <br>
+cbl
+ <br>
+xq
+ <br>
+HighlightingRenderer
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>moonsphereAlien2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>pos (7)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>trigger</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (57)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>bottlesA</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+AudioSource
+ <br>
+Rigidbody
+ <br>
+ks
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock 1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>woodPile (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp gobbo (10)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>fragment (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (16)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (35)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (35)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>FortDunGuard (3)</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+pa
+ <br>
+os
+ <br>
+NavMeshAgent
+ <br>
+CitizenAI
+ <br>
+lh
+ <br>
+ws
+ </details>
+ <details>
+<summary>crosses</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>chair_Invisible 1 (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp (36)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>house (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>platform 1 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock (24)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>torch (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wood (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>carClint</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>crater (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>podExit (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (12)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (63)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2 (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>outpos1 (6)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>BaseofActions</summary>
+ <br>
+Transform
+ <br>
+wb
+ </details>
+ <details>
+<summary>Terrain_Object</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>mesh</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ <br>
+ud
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (40)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>instanceSeagull (2)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>Audio</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>lastpos (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>stairs</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>robbery</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>prison</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Elanor (5)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>WoodcuttingJob</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>BRIDGE (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock4 (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>group</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>rain</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+AudioSource
+ <br>
+px
+ </details>
+ <details>
+<summary>escape</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (48)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>pillar (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (44)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Isladelostontos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>bookshelfAncientFilled (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>carRespawn (16)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Barred_door carve</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Door
+ <br>
+ox
+ <br>
+NavMeshObstacle
+ <br>
+BoxCollider
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>mountain</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>spideranims</summary>
+ <br>
+Transform
+ <br>
+pa
+ </details>
+ <details>
+<summary>ChipSlot</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+Rigidbody
+ <br>
+AudioSource
+ <br>
+ss
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>pillar (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>bed_sleep</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>wps</summary>
+ <br>
+Transform
+ <br>
+sc
+ </details>
+ <details>
+<summary>TimeCar</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+va
+ <br>
+ve
+ <br>
+AudioSource
+ <br>
+AudioSource
+ <br>
+uj
+ <br>
+NavMeshObstacle
+ <br>
+iq
+ <br>
+iq
+ <br>
+jo
+ <br>
+BoxCollider
+ <br>
+sa
+ <br>
+nm
+ <br>
+pa
+ <br>
+sz
+ <br>
+sz
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>fragment</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (29)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>urnebig (2)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>ded (2)</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>wp (30)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>wp_nativebandit (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>DammStage1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>OverWater</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (46)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock_big (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>mesh0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wave1</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock_big (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock (47)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Instance_ArkOre</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+pa
+ <br>
+pf
+ </details>
+ <details>
+<summary>Rock3 (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp (30)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>house (13)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock (58)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Point light (2)</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>chair_Invisible 1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>pillar (10)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>bookshelfAncientFilled (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>yellowstonePond || walkSound9</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Carspace</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>targettext (2)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ <br>
+kh
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>marFire</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>crimsonPos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>animationzero</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>DammStage0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>bgHoverIcon</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Water</summary>
+ <br>
+Transform
+ <br>
+WaterBase
+ <br>
+cbr
+ <br>
+cbq
+ <br>
+cbo
+ <br>
+sc
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Spiky</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>DaycycleOrbit</summary>
+ <br>
+Transform
+ <br>
+Daycycle
+ <br>
+ux
+ <br>
+vo
+ <br>
+AudioSource
+ <br>
+ccl
+ <br>
+qx
+ <br>
+ik
+ <br>
+sv
+ <br>
+sv
+ <br>
+sv
+ <br>
+sv
+ <br>
+sk
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock (82)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>fix_farCamTarget</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Point light (2)</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>navmesh</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3 (16)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock_long (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>pillar (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp_native (12)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>EnvInstance</summary>
+ <br>
+Transform
+ <br>
+sc
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>mountainLOD_001</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Time_Redwood_ExtraBig (1)</summary>
+ <br>
+Transform
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>health</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (46)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock_OldForest</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (30)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>instanceRaven (12)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>job wood</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>prison Edward</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Point light (3)</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>tablet (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>GameCinematicTravel</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Plane (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>dollarPOs (2)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wave1 (2)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Orbit_Venus</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Rock (65)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3 (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3 (40)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>telepos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Elanor (5)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock2 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Terrain_Object</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Stage1 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>WildWestRock B (15)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>CanvasMain</summary>
+ <br>
+RectTransform
+ <br>
+Canvas
+ <br>
+CanvasScaler
+ <br>
+GraphicRaycaster
+ <br>
+id
+ <br>
+kc
+ <br>
+AudioSource
+ <br>
+jb
+ </details>
+ <details>
+<summary>500ad</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+lc
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Rock_long (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>instanceSeagull (9)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>eyes</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock_big (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Orbit_Mercury</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>house (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Woodpatch (2)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (27)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>torch (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>crabmanLine</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (73)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Point light (4)</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>shopMisc</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>beach</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>rumble</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (37)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>climb2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>NativeGoldSmith</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+CapsuleCollider
+ <br>
+ox
+ <br>
+st
+ <br>
+LODGroup
+ <br>
+ok
+ <br>
+AudioSource
+ <br>
+os
+ <br>
+NavMeshAgent
+ <br>
+CitizenAI
+ </details>
+ <details>
+<summary>barLower (1)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Terrain_Object</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp (36)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>WestWoodSensor</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ss
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>GameObject</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Audio</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>wp gobbo (13)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>nutria</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>cavepos4</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>entrance</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>World</summary>
+ <br>
+Transform
+ <br>
+TimeStory
+ <br>
+jw
+ <br>
+pa
+ <br>
+mu
+ <br>
+pa
+ <br>
+lt
+ <br>
+nd
+ <br>
+rn
+ <br>
+nf
+ <br>
+hr
+ </details>
+ <details>
+<summary>wp (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>post 2 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>wp Big (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>WaterSplash</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>bees</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Comic3C</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ </details>
+ <details>
+<summary>fragment</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>eggs (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>Elanor (6)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (6)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>crimson</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>AgentPos (11)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>eyes</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>crystal big (5)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+ox
+ <br>
+pa
+ <br>
+Rigidbody
+ <br>
+pf
+ </details>
+ <details>
+<summary>teleport (1)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>redlamp</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Rock (25)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>tom</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ <br>
+oj
+ </details>
+ <details>
+<summary>wp (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (16)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Doors1850</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>group (2)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (12)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (29)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>fire</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ <br>
+Rigidbody
+ <br>
+Halo
+ <br>
+AudioSource
+ <br>
+mh
+ </details>
+ <details>
+<summary>moon</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock_big (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>donkeyPos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp gobbo (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Time_Redwood_ExtraBig (5)</summary>
+ <br>
+Transform
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (41)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>clock (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>baked (7)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>AgentPos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>fragment (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>caveexit</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>PLCMouseToWorld</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>instanceSeagull (3)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Plane (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>fire</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ <br>
+Rigidbody
+ <br>
+Halo
+ <br>
+AudioSource
+ <br>
+mh
+ </details>
+ <details>
+<summary>fragment (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>DriverFrontPivot</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+ConfigurableJoint
+ </details>
+ <details>
+<summary>rhogurpos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>AgentPos (5)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>guards 2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>pos (4)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Damm</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+NavMeshPrefabInstance
+ </details>
+ <details>
+<summary>wave1 (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>torch</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (14)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>trigger (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>FPSController</summary>
+ <br>
+Transform
+ <br>
+CharacterController
+ <br>
+FirstPersonController
+ <br>
+uk
+ <br>
+Rigidbody
+ <br>
+AudioSource
+ <br>
+jump
+ <br>
+vf
+ <br>
+vd
+ <br>
+mx
+ <br>
+mg
+ <br>
+NavMeshObstacle
+ <br>
+pt
+ <br>
+vc
+ <br>
+ve
+ <br>
+CapsuleCollider
+ <br>
+ml
+ <br>
+Console
+ <br>
+ih
+ <br>
+jt
+ <br>
+py
+ <br>
+kl
+ <br>
+nq
+ <br>
+vn
+ <br>
+pa
+ <br>
+BoxCollider
+ <br>
+vb
+ <br>
+vh
+ <br>
+qr
+ <br>
+ix
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>RightWing</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>pos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Woodpatch (7)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>wp (22)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp_nativebandit (15)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>instance ParkHill Trees</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>box</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Pillar (3)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Elanor (5)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>group (9)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (45)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>BossHealth</summary>
+ <br>
+RectTransform
+ <br>
+iz
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>yellowstonePond </summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Plane (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>roomlight</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>oceanhorizon</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+cbt
+ </details>
+ <details>
+<summary>1520 cookie</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>WaterRipples</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>post (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>WaterLevel</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+tu
+ </details>
+ <details>
+<summary>westtrain0</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>mesh</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>candle_small (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>torch (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>fire</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ <br>
+Rigidbody
+ <br>
+Halo
+ <br>
+AudioSource
+ <br>
+mh
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>carRespawn (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (40)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Spiky (2)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>1870spawnkey</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>randomItemCoconuts (6)</summary>
+ <br>
+Transform
+ <br>
+qa
+ </details>
+ <details>
+<summary>Rock2 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>BehindStore</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wall (1)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (4)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>shopMisc</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>trigger</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>WildWestRock B (4)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (62)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Spiky (1)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>marFort</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>stonewoe</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>post 2 (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>moonShaft</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3 (10)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>spiderwave2 (3)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>chair_Invisible 1 (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (30)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (40)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Rock4 (13)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>ob</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>urnebig</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>pointer_minute</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>BRIDGE</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>QuestDB</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>baked (9)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock (69)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>chopPile</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>eggs (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>wp (12)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>CurItem</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>UraniumOre</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+pa
+ <br>
+pf
+ </details>
+ <details>
+<summary>coral (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Crabcave</summary>
+ <br>
+Transform
+ <br>
+sc
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>WildWestRock B (6)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+ox
+ <br>
+pa
+ <br>
+Rigidbody
+ <br>
+pf
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3 (16)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>house (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>post (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>water</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ <br>
+WaterBob
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>cam_pos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>escapePod</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+mh
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3 (24)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>chandelier_mixed (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+Light
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>coral (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>escapepos (3)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>pos (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Ambience</summary>
+ <br>
+Transform
+ <br>
+sc
+ </details>
+ <details>
+<summary>health_heal</summary>
+ <br>
+Transform
+ <br>
+qg
+ </details>
+ <details>
+<summary>carRespawn (10)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>1870 exit</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>painting 2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (27)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (27)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp swampMonster (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>code (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+oz
+ <br>
+ky
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>2010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (30)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3 (27)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>fence2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ <br>
+BoxCollider
+ <br>
+jz
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>puke</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>thedon</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>trigger (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>chopPile (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>exit (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Terrain_Object</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>NpcStatic</summary>
+ <br>
+Transform
+ <br>
+rq
+ </details>
+ <details>
+<summary>wp (37)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Orbit_Earth</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>1915</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>pillar (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>mountainLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>instance Reserve (7)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock_big (13)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Marker_DaggerJaw</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>Spiky (2)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Instance_ArkOre (4)</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+pa
+ <br>
+pf
+ </details>
+ <details>
+<summary>LandingLights</summary>
+ <br>
+Transform
+ <br>
+nb
+ </details>
+ <details>
+<summary>Tile river (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>pillar (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>randomItemwood (1)</summary>
+ <br>
+Transform
+ <br>
+qa
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp gobbo (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Isladelostontos key</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>instanceDesert (5)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Rock_big only stone (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock_big (17)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (55)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (30)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (20)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (30)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Cube (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>FarRender</summary>
+ <br>
+Transform
+ <br>
+Camera
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+cbl
+ <br>
+bzx
+ <br>
+lp
+ <br>
+FlareLayer
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>wp (47)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>instance Reserve (1)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_004</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>AgentPos (8)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>pickaxe (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>dooractivate</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+ky
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>chair_Invisible 1 (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (45)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock (54)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>platform 1 (14)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>MarvinStatue</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>flag</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SkinnedMeshRenderer
+ <br>
+Cloth
+ </details>
+ <details>
+<summary>tablet (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>cityLife</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>tabernaculum</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>playerLastStep (1)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (38)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>agents</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>CollisionObject1 (1)</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wagonLod (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>fragment (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>instanceSeagull (5)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>Cel_Mercury</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+no
+ <br>
+LensFlare
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>group (6)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>pickaxe</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>WildWestRock B (14)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (55)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>patcliff</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp_native (10)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>chair_Invisible 1 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>ramponeshoot (3)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>BRIDGE (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>crystal big (4)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+ox
+ <br>
+pa
+ <br>
+Rigidbody
+ <br>
+pf
+ </details>
+ <details>
+<summary>bgHoverFill</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>Rock3 (42)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>_audio (1)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+AudioReverbZone
+ </details>
+ <details>
+<summary>preflood6</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Campfire (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Sequence</summary>
+ <br>
+RectTransform
+ </details>
+ <details>
+<summary>eggs (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>Marker_BillsPond</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>cavepos6</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>fragment (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (45)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_008</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (18)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>lod</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>wp (29)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>sit _ale (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3 (50)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (35)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>guard</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ <br>
+ud
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Comic2 tower</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (9)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock (22)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>instanceSeagull (7)</summary>
+ <br>
+Transform
+ <br>
+rl
+ </details>
+ <details>
+<summary>wp (21)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp_native</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>fragment (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Time_Redwood_ExtraBig (12)</summary>
+ <br>
+Transform
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Instance_ArkOre (3)</summary>
+ <br>
+Transform
+ <br>
+Rigidbody
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+pa
+ <br>
+pf
+ </details>
+ <details>
+<summary>Rock3 (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>food</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Rock3 (51)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>posBridge</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>ParkHill_LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+nt
+ </details>
+ <details>
+<summary>ParkHill</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+LODGroup
+ <br>
+sc
+ </details>
+ <details>
+<summary>fragment</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>smoke_takeoff</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>fragment</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>light (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Pickup</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Spiky</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>shock</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>crystal big</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+ox
+ <br>
+pa
+ <br>
+Rigidbody
+ <br>
+pf
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Rock (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Tile pond</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>house (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (44)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_020</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>fragment</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>ambience_suburban</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>wp Big (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Bone_012</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>climb3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>fragment (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (38)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>citizen</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Point light (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>wp (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock (62)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Elanor (7)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Marker_Caldera</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>SwampTile</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock (8)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (39)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock (92)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3 (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3 (11)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (30)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>randomItemCoconuts (8)</summary>
+ <br>
+Transform
+ <br>
+qa
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3 (52)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Terrain_Object</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>group (4)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (20)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_002</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>guard</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ <br>
+ud
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3 (22)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>eyes</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>spiders bc</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>courhouse</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>yellowstonePond </summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (29)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>athorPos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>crystal big (1)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+ox
+ <br>
+pa
+ <br>
+Rigidbody
+ <br>
+pf
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>TerrainSoundDetector</summary>
+ <br>
+Transform
+ <br>
+rx
+ </details>
+ <details>
+<summary>Elanor (9)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Campfire (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>yellowstonePond </summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Black</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Terrain_Object</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>DammStage2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>shopMisc</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>cavetarget</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>crystal</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (9)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>bookshelfAncientFilled (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>door</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Rock (48)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>guard</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ <br>
+ud
+ </details>
+ <details>
+<summary>Gold</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock_big (29)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>flowers Spiky (5)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>shopMisc</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>bookshelfAncientFilled (6)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>shopMisc</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock (39)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wood blocks</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>eyes (3)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Comic3B</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ </details>
+ <details>
+<summary>wp_nativebandit (10)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>level</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>crystal (7)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>BookStand</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (10)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>yellowstonePond || walkSound9</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>chopPile (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp_native (25)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>randomItemCoconuts (5)</summary>
+ <br>
+Transform
+ <br>
+qa
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>WaterLevel</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+tu
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>player</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>house (5)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Rock (87)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>whole</summary>
+ <br>
+Transform
+ <br>
+MeshRenderer
+ <br>
+MeshFilter
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>guard</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ <br>
+ud
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Target 1</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>group (7)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Narrator</summary>
+ <br>
+Transform
+ <br>
+ol
+ <br>
+AudioSource
+ <br>
+ccl
+ </details>
+ <details>
+<summary>mountainLOD_001</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>yellowstonePond </summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_014</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>crate</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>DonSensor</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ss
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Water Mountain</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Cel_MilkyGalaxy</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+no
+ <br>
+BoxCollider
+ <br>
+ox
+ </details>
+ <details>
+<summary>fragment (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Barred_door inactive (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+NavMeshObstacle
+ <br>
+AudioSource
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>WaterMist</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>wp (26)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>trigger</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>fire</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ <br>
+Rigidbody
+ <br>
+Halo
+ <br>
+AudioSource
+ <br>
+mh
+ </details>
+ <details>
+<summary>APiratesLife</summary>
+ <br>
+Transform
+ <br>
+wc
+ </details>
+ <details>
+<summary>pillar (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (44)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>fog</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Spiky</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>bgHover</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>ded</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+Light
+ <br>
+ccf
+ </details>
+ <details>
+<summary>300BC</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+Halo
+ </details>
+ <details>
+<summary>wp_native (18)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>instanceDesert (6)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Stage1 FortDun Marker</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+np
+ <br>
+LODGroup
+ <br>
+sc
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>1520 inv</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>stonetiki2 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock (20)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>WindZone</summary>
+ <br>
+Transform
+ <br>
+WindZone
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>stepPos</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>alert</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>Time_Redwood_Custom (10)</summary>
+ <br>
+Transform
+ <br>
+vp
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>DammStageNpc</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>fire</summary>
+ <br>
+Transform
+ <br>
+BoxCollider
+ <br>
+Rigidbody
+ <br>
+Halo
+ <br>
+AudioSource
+ <br>
+mh
+ </details>
+ <details>
+<summary>house (9)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>CollisionObject1</summary>
+ <br>
+Transform
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>blackFade</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>BRIDGE (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>outpos1</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>TribalStuff</summary>
+ <br>
+Transform
+ <br>
+sc
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Armature</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Torus</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Sphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_009</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2 (4)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Pillar (10)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_Billboard</summary>
+ <br>
+Transform
+ <br>
+BillboardRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>wp (41)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>baked (1)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (17)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>eyes</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Cel_Jupiter</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+ox
+ <br>
+no
+ <br>
+LensFlare
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Bone_018</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>sword</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>head</summary>
+ <br>
+Transform
+ <br>
+SkinnedMeshRenderer
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (15)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (28)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3 (21)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>WaterAfter</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>ambience_suburban (1)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>Citizen</summary>
+ <br>
+Transform
+ <br>
+Animator
+ </details>
+ <details>
+<summary>Plane</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshCollider
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>urnebig (9)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>SafeZones</summary>
+ <br>
+Transform
+ <br>
+qq
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>eat1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Halo
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_006</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>instanceDesert (8)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>wave1 (4)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (60)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3 (24)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>trigger (2)  hole</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>Tradepos</summary>
+ <br>
+Transform
+ <br>
+ox
+ </details>
+ <details>
+<summary>Rock (71)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>geiger</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>CollisionObject0</summary>
+ <br>
+Transform
+ <br>
+SphereCollider
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Point light</summary>
+ <br>
+Transform
+ <br>
+Light
+ <br>
+ox
+ </details>
+ <details>
+<summary>wage_Cylinder</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (14)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_015</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>webs</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (45)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Bone</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp_native (3)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>urnebig (1)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>bgheat</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ <br>
+kh
+ </details>
+ <details>
+<summary>instanceDesert (1)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>bookshelfAncientFilled (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>baked (8)</summary>
+ <br>
+Transform
+ <br>
+Light
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>WaterLevel</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+tu
+ </details>
+ <details>
+<summary>Bone_011</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (36)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>EarthMoon</summary>
+ <br>
+Transform
+ <br>
+ccl
+ </details>
+ <details>
+<summary>shermanshoot</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>reactoirFill</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Image
+ </details>
+ <details>
+<summary>spideranims (1)</summary>
+ <br>
+Transform
+ <br>
+pa
+ </details>
+ <details>
+<summary>gobbonest</summary>
+ <br>
+Transform
+ <br>
+xt
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>wp (13)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>preflood4</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>end (1)</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>pointer_hour</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (34)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_003</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Bone_001</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>crystal (6)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>wp (27)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>stables</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>pillar (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Marker_Ungwohl</summary>
+ <br>
+Transform
+ <br>
+np
+ </details>
+ <details>
+<summary>wp (42)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_005</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp_native (13)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>fragment</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+AudioSource
+ <br>
+ox
+ <br>
+uv
+ <br>
+Halo
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>RockLOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>yellowstonePond </summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (39)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock (37)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_017</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>woodPile</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+NavMeshObstacle
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Bone_010</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ <br>
+oz
+ </details>
+ <details>
+<summary>Bone_013</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp_native (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Elanor (7)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>RockLOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Woodpatch (8)</summary>
+ <br>
+Transform
+ <br>
+AudioSource
+ <br>
+im
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Wide_Redwood_Custom (5)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>eyes</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp wolf</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>crystal (2)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>post 2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Particle System</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>wp_native (7)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>post 2 (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+CapsuleCollider
+ </details>
+ <details>
+<summary>Rock2LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>yellowstonePond </summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>wp (31)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp_nativebandit (12)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>stonetiki4 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>PoliceStuff</summary>
+ <br>
+Transform
+ <br>
+wr
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Rock3LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>pillar (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ <br>
+NavMeshObstacle
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD0</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>DangerSign</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+BoxCollider
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>exhaust</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>sit (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ <br>
+pa
+ </details>
+ <details>
+<summary>spStart</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>pickaxe (2)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>mountain_002</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Elanor (9)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>WaterDroplets</summary>
+ <br>
+Transform
+ <br>
+ParticleSystem
+ <br>
+ParticleSystemRenderer
+ </details>
+ <details>
+<summary>Giant_Redwood_Custom (5)</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3LOD</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>targettext (4)</summary>
+ <br>
+RectTransform
+ <br>
+CanvasRenderer
+ <br>
+Text
+ <br>
+kh
+ </details>
+ <details>
+<summary>urnebig (3)</summary>
+ <br>
+Transform
+ <br>
+MeshCollider
+ <br>
+LODGroup
+ <br>
+ks
+ </details>
+ <details>
+<summary>bottlesA</summary>
+ <br>
+Transform
+ <br>
+LODGroup
+ <br>
+AudioSource
+ <br>
+Rigidbody
+ <br>
+ks
+ <br>
+BoxCollider
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD2</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD1</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>instanceDesert</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Giant_Redwood_Desktop_2_LOD3</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+Tree
+ </details>
+ <details>
+<summary>earthSphere</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+SphereCollider
+ <br>
+MeshRenderer
+ <br>
+ox
+ </details>
+ <details>
+<summary>wp (19)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>flowers (4)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>instanceRocks (1)</summary>
+ <br>
+Transform
+ <br>
+xv
+ </details>
+ <details>
+<summary>Cube</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ </details>
+ <details>
+<summary>Elanor (9)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>wp (33)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp (32)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>pos (8)</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>dest</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Rock3 (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+LODGroup
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Elanor (6)</summary>
+ <br>
+Transform
+ <br>
+Animator
+ <br>
+ox
+ <br>
+ro
+ <br>
+LODGroup
+ <br>
+Rigidbody
+ </details>
+ <details>
+<summary>Bone_007</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>wp (10)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>wp gobbo (12)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+pa
+ </details>
+ <details>
+<summary>Bone_019</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>Bone_016</summary>
+ <br>
+Transform
+ </details>
+ <details>
+<summary>tablet city</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+BoxCollider
+ <br>
+MeshRenderer
+ <br>
+mo
+ <br>
+ox
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
+ <details>
+<summary>Rock2LOD (1)</summary>
+ <br>
+Transform
+ <br>
+MeshFilter
+ <br>
+MeshRenderer
+ <br>
+MeshCollider
+ </details>
 </details>
