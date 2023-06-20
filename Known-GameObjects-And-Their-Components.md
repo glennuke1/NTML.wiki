@@ -1,16 +1,5 @@
 <details>
 <summary>FPSController</summary>
-<br>
-Comp1
-<br>
-Comp2
-<br>
-Comp3
-</details>
-
-<details>
-<summary>FPSController2</summary>
-<br>
 Comp1
 <br>
 Comp2
