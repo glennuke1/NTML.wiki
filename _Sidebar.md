@@ -1,3 +1,3 @@
 # Modding Documentation
 
-[[How to make a simple mod]]
+* [[How to make a simple mod]]
