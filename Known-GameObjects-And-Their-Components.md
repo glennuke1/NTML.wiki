@@ -1,11 +1,6 @@
-
- <details>
-<summary>DeveloperToolkit</summary>
- <br>
-Transform
- <br>
-DeveloperToolkit
- </details>
+<details>
+<summary>Main Menu</summary>
+<br>
  <details>
 <summary>lamp (16)</summary>
  <br>
@@ -2398,3 +2393,12 @@ RectTransform
 CanvasRenderer
  <br>
 Text
+<br>
+</details>
+</details>
+
+<details>
+<summary>Game</summary>
+<br>
+lada
+</details>
